@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamFlix</title>
+</head>
+<body>
+    <h1> StreamFlix</h1>
+    <p> melhor site de catálagos de: <br> filmes <br> séries <br> animes e <br> doramas</p>
+    <input type="checkbox" id="toggle-filmes">
+    <label for="toggle-filmes" class="botao-filmes"> Filmes</label>
+    
+
+    <o>
+        <li><a href="filmes"> Filmes</a></li>
+        <li><a href="ação"> Ação</a></li> 
+        <li><a href="romance"> Romance</a></li>
+        <li><a href="Aventura"> Aventura</a></li>
+        <li><a href="fantasia"> Fantasia</a></li>
+        <li><a href="comédia">Comédia</a></li>
+        <li><a href="terror">Terror</a></li>
+        <li><a href="família"> Família</a></li>
+    </o>
+     <ul>
+        <li><a href="séries"> séries</a></li>
+         <li><a href="ação"> Ação</a></li> 
+        <li><a href="romance"> Romance</a></li>
+        <li><a href="Aventura"> Aventura</a></li>
+        <li><a href="fantasia"> Fantasia</a></li>
+        <li><a href="comédia">Comédia</a></li>
+        <li><a href="terror">Terror</a></li>
+        <li><a href="família"> Família</a></li>
+    </ul>
+    <ul>
+        <li><a href="animes"> Animes</a></li>
+        <li><a href="séries"> Séries</a></li>
+        <li><a href="filmes"> Filmes</a></li>
+         <li><a href="ação"> Ação</a></li> 
+        <li><a href="romance"> Romance</a></li>
+        <li><a href="Aventura"> Aventura</a></li>
+        <li><a href="fantasia"> Fantasia</a></li>
+        <li><a href="comédia">Comédia</a></li>
+        <li><a href="terror">Terror</a></li>
+        <li><a href="família"> Família</a></li>
+    </ul>
+    <ul>
+        <li><a href="doramas"></a></li>
+         <li><a href="séries"> Séries</a></li>
+        <li><a href="filmes"> Filmes</a></li>
+         <li><a href="ação"> Ação</a></li> 
+        <li><a href="romance"> Romance</a></li>
+        <li><a href="Aventura"> Aventura</a></li>
+        <li><a href="fantasia"> Fantasia</a></li>
+        <li><a href="comédia">Comédia</a></li>
+        <li><a href="terror">Terror</a></li>
+        <li><a href="família"> Família</a></li>
+    </ul>
+</body>
+</html>
